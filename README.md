@@ -29,32 +29,7 @@ Built with React, TypeScript, Vite, Tailwind CSS, and Three.js, combining an iOS
 - Lucide React (`lucide-react`)
 - Node built-in test runner (`node --test`)
 
-## Project Structure
 
-```text
-├── public/
-│   └── favicon.svg                  # GM iOS-style SVG favicon
-├── src/
-│   ├── app/
-│   │   ├── components/
-│   │   │   ├── AcademicWidget.tsx   # Interactive B.Tech / Inter / SSC gauge switcher
-│   │   │   ├── Gauge.tsx            # Radial tick SVG gauge
-│   │   │   ├── HeroPortrait.tsx     # Centered portrait with pixel-break & tilt
-│   │   │   ├── Navbar.tsx           # Section links + theme/motion controls
-│   │   │   ├── ParticleFluidCanvas.tsx # GPU fluid & particle cloud background
-│   │   │   └── ScrambleGridCanvas.tsx  # Black monospace canvas scramble grid
-│   │   ├── hooks/
-│   │   │   └── useTextScramble.ts   # Viewport reveal text scramble hook
-│   │   ├── App.tsx                  # Main portfolio layout & contact composer
-│   │   └── resume.ts                # Verified resume data constants
-│   ├── styles/
-│   │   ├── fonts.css
-│   │   └── index.css                # Theme tokens, glass styles & orb animations
-│   └── main.tsx
-├── tests/
-│   └── hero.test.mjs                # Unit & SSR markup tests
-└── index.html
-```
 
 ## Getting Started
 
